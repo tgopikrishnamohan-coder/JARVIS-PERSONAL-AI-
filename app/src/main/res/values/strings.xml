@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jarvis</string>
+    <string name="jarvis_accessibility_desc">Allows Jarvis to automatically tap Send in WhatsApp after you confirm by voice ("send", "send it", or "send it jarvis").</string>
+</resources>
